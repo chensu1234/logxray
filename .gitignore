@@ -1,0 +1,18 @@
+# logxray specific
+log/*.log
+log/*.txt
+log/*.json
+
+# OS files
+.DS_Store
+*.swp
+*~
+
+# Editor files
+.vscode/
+.idea/
+*.sublime-*
+
+# Test files
+tmp/
+temp/
